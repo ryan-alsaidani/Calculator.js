@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calc</title>
+</head>
+<body style="background-color:white">
+	
+	<main style="color:gold;height:90%;width:80%;margin:5% 10% 5% 10%; background-color :black">
+		
+		<h3 style="margin:0% 0% 0% 35% ">Triple Minds</h3>
+		<hr>
+		<input type="" style="width:100%;height:10%" placeholder="math"/>
+		<input id="R" type="" style="width:100%" placeholder="Show Result" oninput="VarNameText()"/>
+		<select style="width:49%" >
+			<option>Variables list</option>
+<!-- options by JS-->
+        </select>
+        <input type="text" style="width:49%" placeholder="Var name edito/creator" oninput="VarNameText()" id="VNT" />
+       <p id="VarNameP" style="color:red"></p>
+        <button>Yes_Save</button><br><hr>
+<button id="B0"> 0</button>
+<button id="B1"> 1</button>
+<button id="B2"> 2</button>
+<button id="B3"> 3</button>
+<button id="B4"> 4</button>
+<button id="B5"> 5</button>
+<button id="B6"> 6</button>
+<button id="B7"> 7</button>
+<button id="B8"> 8</button>
+<button id="B9"> 9</button>
+<br>
+<button id="Bp" style="width:23%">➕</button>
+<button id="Bm" style="width:23%">➖</button>
+<button id="Bf" style="width:23%">✖️</button>
+<button id="Bd" style="width:23%">➗</button>
+        
+        
+		</main>
+		
+	<script>
+		//Some scripts to understand
+		let result = document.getElementById("R");
+		let savingPhrase= document.getElementById("VarNameP");
+		let VNT = document.getElementById("VNT");
+		function VarNameText(){
+			savingPhrase.innerHTML =`Do you want to save ${result.value} as ${VNT.value} ?`;
+			}
+	    //_____________________________
+	
+	
+        	</script>
+</body>
+</html>
